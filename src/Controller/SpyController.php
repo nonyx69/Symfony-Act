@@ -16,7 +16,7 @@ final class SpyController extends AbstractController
     public function __construct(private AgentRepository $agentRepository){}
     
     #[Route('/api/agency/recruit', name: 'app_spy', methods: 'POST')]
-    public function Spy(Request $request, EntityManagerInterface $entityManager): Response
+    public function Spy(Request $request, EntityManagerInterface $entityManager)
     {
         
         $data = json_decode($request->getContent(), true);
